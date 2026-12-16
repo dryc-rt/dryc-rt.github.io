@@ -19,6 +19,11 @@
     .unit{margin:0 0 24px;color:var(--muted);font-size:15px;line-height:1.6}
     .badge{display:inline-block;margin-bottom:24px;border:1px solid #40556e;background:#192535;color:#d4e4f7;border-radius:999px;padding:6px 12px;font-size:13px}
     .button{display:flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;border-radius:10px;background:linear-gradient(135deg,#b93608,var(--copper));color:white;text-decoration:none;font-weight:700;font-size:16px}
+    .start-note{margin:0 0 14px;color:var(--text);font-weight:600}
+    .button-start{background:#24394e;border:1px solid #527394}
+    .step-note{margin:12px 0 22px}
+    .stop-note{padding-top:18px;border-top:1px solid var(--line)}
+    .stop-note a{color:#f7b66e;text-underline-offset:3px}
     .button:hover{filter:brightness(1.12)}
     a:focus-visible,summary:focus-visible{outline:3px solid #f8c77c;outline-offset:5px}
     .access{margin:16px 0 0;color:var(--muted);font-size:14px;line-height:1.6}
@@ -36,8 +41,12 @@
     <h1>DRyC-Reportes</h1>
     <p class="unit">Dirección de Riesgos y Control<br>División Radomiro Tomic</p>
     <span class="badge">Acceso privado</span>
-    <a class="button" href="https://shiny-invention-4j5q6jqpxrqwfq7xp-5000.app.github.dev/" rel="noreferrer">Abrir sistema</a>
-    <p class="access">GitHub solicitará una cuenta autorizada para este entorno. Después, ingresa con tu usuario del sistema.</p>
+    <p class="access start-note">Si el sistema está apagado, primero enciéndelo desde GitHub.</p>
+    <a class="button button-start" href="https://github.com/codespaces/shiny-invention-4j5q6jqpxrqwfq7xp" target="_blank" rel="noopener noreferrer">1. Encender o reanudar en GitHub ↗</a>
+    <p class="access step-note">Se abre otra pestaña. Inicia sesión con la cuenta propietaria del Codespace y espera a que el entorno termine de iniciar. Luego vuelve aquí.</p>
+    <a class="button" href="https://shiny-invention-4j5q6jqpxrqwfq7xp-5000.app.github.dev/" rel="noreferrer">2. Abrir sistema</a>
+    <p class="access">Si ya está encendido, puedes abrir el sistema directamente. La aplicación solicitará tu usuario y contraseña.</p>
+    <p class="access stop-note">Al terminar, <a href="https://github.com/codespaces" target="_blank" rel="noopener noreferrer">detén DRyC-Reportes en GitHub</a> desde su menú → Stop codespace. Cerrar la página no lo apaga.</p>
     <details>
       <summary>¿El sistema no abre?</summary>
       <p>El entorno puede estar suspendido por inactividad. Su propietario debe iniciarlo o reanudarlo y esperar a que la aplicación esté disponible.</p>
